@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BNR Product Payment</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f4f4;
+      text-align: center;
+      padding: 40px;
+    }
+    .card {
+      background: white;
+      max-width: 350px;
+      margin: auto;
+      padding: 20px;
+      border-radius: 15px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+    .card img {
+      width: 100%;
+      border-radius: 10px;
+    }
+    .card h2 {
+      margin: 15px 0 5px;
+    }
+    .price {
+      color: #ff4b4b;
+      font-size: 22px;
+      margin-bottom: 20px;
+    }
+    button {
+      background-color: #ff4b4b;
+      color: white;
+      border: none;
+      padding: 12px 25px;
+      border-radius: 10px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+    button:hover {
+      background-color: #d93636;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <img src="https://via.placeholder.com/300x200.png?text=BNR+Product" alt="BNR Product">
+    <h2>Awesome Product</h2>
+    <p class="price">₹99 only</p>
+    <p>This is an awesome product made by BNR 😎</p>
+    <button onclick="window.location.href='upi://pay?pa=bnr@upi&pn=BNR&am=99&cu=INR'">
+      BUY NOW
+    </button>
+  </div>
+
+</body>
+</html>
